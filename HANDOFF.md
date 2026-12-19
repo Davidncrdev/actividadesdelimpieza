@@ -51,3 +51,4 @@ vercel project ls --scope davids-projects-e926ced9
 - Estilos en `css/styles.css`, JS en `js/app.js`, fuentes Boska y fotos en `assets/`. Créditos de imágenes: `assets/img/credits.json` y `/creditos`.
 - `.vercelignore` excluye `build/`, `HANDOFF.md`, `.htaccess` y los lockfiles del despliegue.
 - Pendiente de datos reales: reseñas/cifras de clientes, dirección fiscal y NIF en el aviso legal.
+- Imágenes: tras añadir o cambiar una foto en `assets/img/`, ejecuta `python3 build/images.py` (necesita Pillow) antes de `build.py`. Genera versiones WebP de 480, 960 y 1400 px que `build.py` sirve con `srcset`; si faltan, se sirve el JPEG original.

@@ -80,7 +80,17 @@ def _zig():
 ZIG = _zig()
 
 
-def picture(im, alt, cls='', lazy=True, extra=''):
+def srcset(im):
+    """Variantes WebP creadas por build/images.py (vacío si no existen)."""
+    base = im['src'][1:-4]
+    found = [(w, '/%s-%d.webp' % (base, w)) for w in (480, 960, 1400) if os.path.exists('%s-%d.webp' % (base, w))]
+    return ', '.join('%s %dw' % (u, w) for w, u in found)
+
+
+def picture(im, alt, cls='', lazy=True, extra='', sizes='(max-width: 800px) 100vw, 33vw'):
+    ss = srcset(im)
+    if ss:
+        extra = ' srcset="%s" sizes="%s"%s' % (ss, sizes, extra)
     return '<img src="%s" alt="%s" width="%d" height="%d"%s%s%s>' % (
         im['src'], esc(alt), im['w'], im['h'], ' class="%s"' % cls if cls else '', ' loading="lazy" decoding="async"' if lazy else ' fetchpriority="high"', extra)
 
@@ -193,7 +203,7 @@ def footer():
         </div>
       </div>
       <div class="back-addr">
-        <div class="stamp" aria-hidden="true"><img src="{st['src']}" alt="" width="{st['w']}" height="{st['h']}" loading="lazy"></div>
+        <div class="stamp" aria-hidden="true">{picture(st, '', sizes='240px')}</div>
         <ul>
           <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
           <li><a href="tel:{TEL}" data-ctx="footer">{PHONE}</a></li>
@@ -323,7 +333,7 @@ def build_home():
     body = f"""
 <section class="hero" data-hero aria-label="Presentación">
   <div class="hero-stage">
-    {picture(hero, 'Calle Larios de Málaga, con sus edificios de ladrillo y balcones de forja, el suelo de mármol pulido y farolas con flores', 'hero-photo', lazy=False)}
+    {picture(hero, 'Calle Larios de Málaga, con sus edificios de ladrillo y balcones de forja, el suelo de mármol pulido y farolas con flores', 'hero-photo', lazy=False, sizes='100vw')}
     <div class="hero-card" data-hero-card>
       <div class="hero-card-body" data-hero-body>
         <h1 class="hero-title"><span>Empresa</span><span>de limpieza</span><span>en Málaga</span></h1>
@@ -437,7 +447,7 @@ def build_home():
     ld = jsonld(BUSINESS, WEBSITE, faq_ld(FAQ_HOME))
     page('', 'Empresa de Limpieza en Málaga | Actividades de Limpieza',
          'Empresa de limpieza en Málaga desde 2008. Comunidades, oficinas, colegios, parkings y fin de obra. Presupuesto gratis en 24 h, sin permanencia.',
-         body, page_nav='/', home=True, ld=ld, preload='<link rel="preload" as="image" href="%s" fetchpriority="high">\n' % hero['src'],
+         body, page_nav='/', home=True, ld=ld, preload='<link rel="preload" as="image" href="%s" imagesrcset="%s" imagesizes="100vw" fetchpriority="high">\n' % (hero['src'], srcset(hero)),
          extra_script='<script>window.ADL_LISTS=%s;</script>\n' % json.dumps(dict({k: {'service': SERVICE_BY_SLUG[v[0]]['full'], 'tasks': [list(t) for t in v[1]]} for k, v in CHECKLISTS.items()}, _wa=WA), ensure_ascii=False))
 
 
@@ -457,7 +467,7 @@ def split(crumb_items, h1, lede, actions, im, alt, meta_html=''):
     {meta_html}
     <div class="phero-actions" data-reveal style="--d:140ms">{actions}</div>
   </div>
-  <figure class="split-media" data-reveal="clip">{picture(im, alt, lazy=False)}<figcaption class="credit">{credit_inline(im)}</figcaption></figure>
+  <figure class="split-media" data-reveal="clip">{picture(im, alt, lazy=False, sizes='(max-width: 800px) 100vw, 50vw')}<figcaption class="credit">{credit_inline(im)}</figcaption></figure>
 </section>"""
 
 
