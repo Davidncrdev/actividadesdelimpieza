@@ -281,7 +281,7 @@ def bar_links(items, cls=''):
 
 # ═════════════════ HOME ═════════════════
 FAQ_HOME = [
-    dict(q='¿Qué zonas de Málaga cubrís?', a='Toda la provincia: la capital (Centro, Teatinos, Carretera de Cádiz, Cruz de Humilladero, Puerto de la Torre, El Palo), la Costa del Sol (Torremolinos, Benalmádena, Fuengirola, Mijas, Marbella, Estepona), Rincón de la Victoria, Vélez-Málaga y Antequera. Si tu zona no aparece, escríbenos: valoramos cada caso. <a href="/zonas">Ver las zonas</a>.'),
+    dict(q='¿Qué zonas de Málaga cubrís?', a='Toda la provincia: la capital (Centro, Teatinos, Carretera de Cádiz, Cruz de Humilladero, Puerto de la Torre, El Palo), la Costa del Sol (Torremolinos, Benalmádena, Fuengirola, Mijas, Marbella, Estepona), Rincón de la Victoria, Vélez-Málaga, Antequera, y Coín y el Valle del Guadalhorce. Si tu zona no aparece, escríbenos: valoramos cada caso. <a href="/zonas">Ver las zonas</a>.'),
     dict(q='¿El presupuesto es gratis y sin compromiso?', a='Sí. Visitamos el espacio si hace falta y te enviamos una propuesta detallada en menos de 24 horas laborables: tareas, frecuencias y precio cerrado. No firmas nada hasta que lo apruebas.'),
     dict(q='¿Qué productos utilizáis?', a='Productos profesionales ecológicos, biodegradables y seguros para personas, mascotas y superficies. En colegios, clínicas y centros deportivos aplicamos protocolos específicos de desinfección.'),
     dict(q='¿Con qué frecuencia hacéis los servicios?', a='Diaria, semanal, quincenal o mensual, según el espacio y su uso. También hacemos limpiezas puntuales: fin de obra, puesta a punto de viviendas, eventos y servicios extraordinarios.'),
@@ -504,7 +504,7 @@ def build_servicios():
 <li>Una persona de contacto y un checklist en cada visita.</li>
 <li>Sin permanencia: se ajusta o se cancela con un preaviso.</li>
 </ul>
-<p>Trabajamos en <a href="/zonas">diez zonas de la provincia de Málaga</a>. Si dudas sobre qué necesitas, lee nuestras <a href="/blog">guías del blog</a> o <a href="/contacto">escríbenos</a>.</p>
+<p>Trabajamos en <a href="/zonas">once zonas de la provincia de Málaga</a>. Si dudas sobre qué necesitas, lee nuestras <a href="/blog">guías del blog</a> o <a href="/contacto">escríbenos</a>.</p>
 </article>
 </div>
 {reply(wa_text='Hola, me gustaría pedir un presupuesto de limpieza.')}"""
@@ -518,7 +518,7 @@ def build_zonas():
     rows = ''.join('<a href="/%s" data-reveal><div><h2>%s</h2><p>%s</p><p class="small muted" style="margin-top:8px">%s</p></div>%s</a>' % (
         z['slug'], z['name'], z['hoods'], z['hook'], picture(img(z['img']), z['alt'])) for z in ZONES)
     hero = split([('Inicio', '/'), ('Zonas', None)], 'Zonas de servicio: de la capital a la costa',
-                 'Cubrimos Málaga capital, la Costa del Sol, la Axarquía y Antequera con los mismos estándares: equipo propio, presupuesto en 24 h y sin permanencia. Elige tu zona.',
+                 'Cubrimos Málaga capital, la Costa del Sol, la Axarquía, Antequera y el Valle del Guadalhorce con los mismos estándares: equipo propio, presupuesto en 24 h y sin permanencia. Elige tu zona.',
                  f'<a class="btn" href="/presupuesto">Pedir presupuesto</a><a class="btn-text" href="tel:{TEL}">Llamar {PHONE}</a>',
                  img('malaga-gibralfaro'), 'Vista panorámica de Málaga y su puerto desde el castillo de Gibralfaro')
     body = f"""{hero}
@@ -530,7 +530,7 @@ def build_zonas():
     ld = jsonld(breadcrumb([('Inicio', DOMAIN + '/'), ('Zonas', None)]),
                 {'@context': 'https://schema.org', '@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': url(z['slug']), 'name': 'Limpieza en ' + z['name']} for i, z in enumerate(ZONES)]})
     page('zonas', 'Zonas de Servicio en Málaga | Actividades de Limpieza',
-         'Limpieza profesional en toda la provincia de Málaga: capital, Torremolinos, Benalmádena, Fuengirola, Marbella, Mijas, Estepona, Vélez-Málaga y Antequera.', body, ld=ld)
+         'Limpieza profesional en toda la provincia de Málaga: capital, Costa del Sol, Rincón, Vélez-Málaga, Antequera, Coín y Valle del Guadalhorce.', body, ld=ld)
 
 
 # ═════════════════ SERVICIO / ZONA (detalle) ═════════════════
@@ -543,6 +543,28 @@ def ficha_html(p, heading):
     items = ''.join('<li><span class="tick" aria-hidden="true"></span><span><b>%s</b>%s</span></li>' % (c['b'] + (':' if c['t'] else ''), (' ' + c['t']) if c['t'] else '') for c in p['checks'])
     return f"""<aside class="ficha sheet" data-reveal><h2>{esc(heading)}</h2><ul>{items}</ul>
 <div class="ficha-actions"><a class="btn" href="/presupuesto">Pedir presupuesto</a><a class="btn-text" href="{wa_link(urllib_unquote(p['wa_text']))}" data-ctx="ficha">Escribir por WhatsApp</a></div></aside>"""
+
+
+# Zonas destacadas en «En tu zona» por servicio (oficinas: las de más búsquedas en Search Console).
+SERVICE_ZONES = {'limpieza-oficinas': ['limpieza-malaga', 'limpieza-rincon-de-la-victoria', 'limpieza-coin', 'limpieza-torremolinos']}
+
+
+def office_block(z):
+    return f"""
+<h2>Limpieza de oficinas en {esc(z['short'])}</h2>
+<p>{esc(ZONE_OFFICES[z['slug']])} Trabajamos fuera del horario laboral, a primera hora, al cierre o en fin de semana, con un equipo fijo que conoce la oficina y repone papel, jabón y gel en cada visita.</p>
+<p>Consulta todo lo que incluye nuestro servicio de <a href="/limpieza-oficinas">limpieza de oficinas</a> o <a href="/presupuesto">pide presupuesto</a> para tu oficina en {esc(z['short'])}: te respondemos en 24 horas laborables.</p>
+"""
+
+
+def office_zones():
+    items = ''.join('<li><a href="/%s"><b>Limpieza de oficinas en %s</b></a>: %s</li>' % (z['slug'], esc(z['short']), esc(z['hoods'])) for z in ZONES)
+    return f"""
+<h2>Limpieza de oficinas en Málaga y provincia</h2>
+<p>Damos servicio de limpieza de oficinas en toda la provincia, con los mismos equipos y el mismo presupuesto cerrado. Estas son las zonas donde trabajamos a diario:</p>
+<ul>{items}</ul>
+<p>Si tu oficina está en otro municipio, <a href="/contacto">escríbenos</a>: valoramos cada caso.</p>
+"""
 
 
 def detail(slug, kind):
@@ -560,6 +582,10 @@ def detail(slug, kind):
         if len(title) > 60:
             title = 'Limpieza en %s | %s' % (z['name'], BRAND)
     prose = prose_clean(p['prose'])
+    if kind == 'zone' and slug in ZONE_OFFICES:
+        prose += office_block(ZONE_BY_SLUG[slug])
+    elif slug == 'limpieza-oficinas':
+        prose += office_zones()
     quote = '<p class="pull">%s</p>' % esc(p['quote']) if p['quote'] else ''
     if kind == 'zone':
         rel1 = thumb_links(zone_items(p['near']))
@@ -567,7 +593,7 @@ def detail(slug, kind):
         t1, t2 = 'También trabajamos cerca', 'Servicios que más se piden'
     else:
         rel1 = thumb_links(service_items(p['near']))
-        rel2 = thumb_links(zone_items([zz['slug'] for zz in ZONES[:4]]))
+        rel2 = thumb_links(zone_items(SERVICE_ZONES.get(slug, [zz['slug'] for zz in ZONES[:4]])))
         t1, t2 = 'Servicios relacionados', 'En tu zona'
     actions = f'<a class="btn" href="/presupuesto" data-ctx="hero">Pedir presupuesto</a><a class="btn-text" href="{wa_link(urllib_unquote(p["wa_text"]))}" data-ctx="hero">WhatsApp</a>'
     hero = split([('Inicio', '/'), parent, (name, None)], h1, p['lede'], actions, im, alt)
@@ -904,7 +930,8 @@ def main():
     open('vercel.json', 'a').write('\n')
     # CSS: zigzag
     css = open('css/styles.css', encoding='utf-8').read()
-    css = re.sub(r'--zig: [^;]*;', '', css)
+    css = re.sub(r'\n[ \t]*--zig: [^;]*;', '', css)
+    css = re.sub(r'(\n[ \t]*)+\n(  --ease: )', r'\n\2', css, count=1)
     css = css.replace('  --ease: cubic-bezier(0.23, 1, 0.32, 1);', '  --zig: %s;\n  --ease: cubic-bezier(0.23, 1, 0.32, 1);' % ZIG, 1)
     open('css/styles.css', 'w', encoding='utf-8').write(css)
     print('páginas:', len(WRITTEN))

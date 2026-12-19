@@ -7,7 +7,7 @@ PHONE = '642 11 89 72'
 TEL = '642118972'
 WA = '34642118972'
 EMAIL = 'info@actividadesdelimpieza.com'
-TODAY = '2026-10-21'
+TODAY = '2026-12-19'
 BRAND = 'Actividades de Limpieza'
 
 
@@ -110,8 +110,26 @@ ZONES = [
          alt='Vista de Vélez-Málaga y su castillo'),
     dict(slug='limpieza-antequera', name='Antequera', short='Antequera', img='antequera', hoods='Centro histórico, La Verónica y el polígono industrial.', hook='Comunidades, oficinas y naves.',
          alt='Antequera con la Peña de los Enamorados al fondo'),
+    # TODO: sustituir la imagen por una foto de Coín (ahora usa la de oficinas).
+    dict(slug='limpieza-coin', name='Coín y Valle del Guadalhorce', short='Coín', img='oficinas', hoods='Coín, Alhaurín el Grande, Alhaurín de la Torre, Cártama y Estación de Cártama.', hook='Oficinas, comunidades y naves del interior.',
+         alt=STOCK['oficinas']),
 ]
 ZONE_BY_SLUG = {z['slug']: z for z in ZONES}
+
+# Texto propio de cada zona para el bloque «Limpieza de oficinas en …» (Search Console: casi todas
+# las impresiones vienen de «limpieza de oficinas» + municipio). Coín lo lleva ya en su prosa.
+ZONE_OFFICES = {
+    'limpieza-malaga': 'Despachos del Centro y la calle Larios, consultoras y tecnológicas de Teatinos y del Parque Tecnológico, y oficinas comerciales de la Carretera de Cádiz y Cruz de Humilladero.',
+    'limpieza-torremolinos': 'Gestorías, inmobiliarias y despachos del centro y la avenida Palma de Mallorca, clínicas y oficinas de Playamar y El Pinillo.',
+    'limpieza-benalmadena': 'Despachos y clínicas de Arroyo de la Miel, oficinas de Benalmádena Costa y negocios del entorno de Puerto Marina.',
+    'limpieza-fuengirola': 'Gestorías, academias y oficinas del centro y Los Boliches, y despachos de Las Lagunas y Torreblanca.',
+    'limpieza-marbella': 'Despachos profesionales del casco antiguo y la Milla de Oro, inmobiliarias de Nueva Andalucía y Puerto Banús, y oficinas de San Pedro Alcántara.',
+    'limpieza-mijas': 'Oficinas de La Cala y Calahonda, inmobiliarias y gestorías de Las Lagunas, y oficinas de administración de urbanizaciones.',
+    'limpieza-estepona': 'Despachos del casco antiguo, inmobiliarias de Cancelada y El Paraíso, y oficinas de urbanizaciones del litoral.',
+    'limpieza-rincon-de-la-victoria': 'Gestorías, clínicas y despachos del paseo y del centro, y oficinas de La Cala del Moral y Benagalbón.',
+    'limpieza-velez-malaga': 'Oficinas y despachos del centro de Vélez, asesorías de Torre del Mar y oficinas de empresas agrícolas de la Axarquía.',
+    'limpieza-antequera': 'Oficinas y despachos de La Verónica y del centro, y oficinas de parcela en los polígonos junto a la A-92.',
+}
 
 # ───────── Hoja de control (herramienta) ─────────
 # tier: v = cada visita, m = cada mes, x = a petición

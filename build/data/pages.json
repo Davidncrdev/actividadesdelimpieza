@@ -61,8 +61,8 @@
   "faq_h2": "Preguntas frecuentes en Antequera",
   "near": [
    "limpieza-malaga",
-   "limpieza-velez-malaga",
-   "limpieza-mijas"
+   "limpieza-coin",
+   "limpieza-velez-malaga"
   ],
   "wa_text": "Hola%2C%20quiero%20un%20presupuesto%20de%20limpieza%20en%20Antequera.",
   "cta_lede": "Dinos si es una comunidad, una oficina, un local o una nave de los polígonos. Te enviamos la propuesta cerrada, gratis y sin compromiso, con el desplazamiento incluido.",
@@ -136,6 +136,75 @@
   "wa_text": "Hola%2C%20quiero%20un%20presupuesto%20de%20limpieza%20en%20Benalm%C3%A1dena.",
   "cta_lede": "Cuéntanos si tu comunidad o tu negocio está en la Costa, Arroyo de la Miel, el Pueblo o el Puerto Marina, y te enviamos la propuesta cerrada en 24 horas laborables.",
   "img_alt": "Urbanización con piscina y vistas al mar en Benalmádena, zona de comunidades que mantenemos todo el año"
+ },
+ "limpieza-coin": {
+  "title": "Limpieza en Coín y Valle del Guadalhorce | Actividades de Limpieza",
+  "desc": "Empresa de limpieza en Coín, Alhaurín el Grande, Alhaurín de la Torre y Cártama: oficinas, comunidades y naves. Presupuesto en 24 h. Tel. 642 11 89 72",
+  "og_title": "Limpieza en Coín y Valle del Guadalhorce | Actividades de Limpieza",
+  "og_desc": "Empresa de limpieza en Coín y el Valle del Guadalhorce: oficinas, comunidades, naves y fin de obra. Presupuesto cerrado en 24 h.",
+  "h1_old": "",
+  "lede": "Oficinas, comunidades y naves en Coín, Alhaurín el Grande, Alhaurín de la Torre y Cártama, con los mismos equipos y protocolos que en Málaga capital y el desplazamiento incluido.",
+  "checks": [
+   {
+    "b": "Oficinas y despachos",
+    "t": "asesorías, gestorías y clínicas, fuera de horario."
+   },
+   {
+    "b": "Comunidades",
+    "t": "portales, escaleras, ascensores y garajes."
+   },
+   {
+    "b": "Urbanizaciones",
+    "t": "zonas comunes, accesos y cuartos de basura."
+   },
+   {
+    "b": "Naves y polígonos",
+    "t": "fregado mecánico y oficinas de parcela."
+   },
+   {
+    "b": "Fin de obra",
+    "t": "viviendas y naves listas para entregar."
+   },
+   {
+    "b": "Desplazamiento incluido",
+    "t": "en el presupuesto cerrado."
+   }
+  ],
+  "aside_h2": "Del centro de Coín a los polígonos de Cártama, con el mismo equipo",
+  "aside_eyebrow": "Qué hacemos en el valle",
+  "prose": "<h2>Coín y el Valle del Guadalhorce, a media hora de Málaga</h2>\n<p>El Valle del Guadalhorce es el interior más cercano a la capital: Coín, Alhaurín el Grande, Alhaurín de la Torre, Cártama, Pizarra y Álora se reparten entre huertas, pueblos blancos y polígonos que no paran de crecer. Muchas empresas y familias han elegido el valle para estar cerca de Málaga y de la costa sin pagar los precios del litoral, y eso ha traído oficinas, comercios, clínicas, naves y nuevas urbanizaciones. En <a href=\"/\">Actividades de Limpieza</a> damos servicio a toda la comarca con los mismos equipos y los mismos protocolos que en la capital.</p>\n<p>Llegamos por la A-357 y la A-355, con vehículo propio, material y maquinaria. El desplazamiento va incluido en el presupuesto cerrado que enviamos en 24 horas laborables, así que no hay sorpresas en la factura por trabajar en el interior.</p>\n<h2>Dónde trabajamos en el valle</h2>\n<p><b>Coín</b> es el centro comercial y de servicios de la comarca. Limpiamos asesorías, despachos, clínicas y comercios del centro, y comunidades de vecinos con portales, escaleras y garajes.</p>\n<p><b>Alhaurín el Grande y Alhaurín de la Torre</b> combinan pueblo, urbanizaciones y empresas. Mantenemos zonas comunes de urbanizaciones, oficinas y locales, con frecuencias diarias, semanales o quincenales según el uso.</p>\n<p><b>Cártama y Estación de Cártama</b> concentran polígonos, naves y empresas de logística. Aquí trabajamos con <a href=\"/limpieza-con-maquinaria\">maquinaria</a> de grandes superficies y hacemos <a href=\"/limpieza-fin-de-obra\">limpieza de fin de obra</a> antes de la entrega de naves y viviendas.</p>\n<p><b>Pizarra, Álora y el resto del valle</b> se valoran caso por caso: si el volumen de horas lo permite, el presupuesto sigue siendo cerrado y el servicio, el mismo.</p>\n<h2>Limpieza de oficinas en Coín y la comarca</h2>\n<p>Asesorías, gestorías, despachos y clínicas del centro de Coín, oficinas de Alhaurín el Grande y Alhaurín de la Torre y oficinas de nave en los polígonos de Cártama. Trabajamos antes de la apertura, al cierre o en fin de semana, con un equipo fijo que conoce cada espacio: despachos, baños, office, suelos, cristales y reposición de consumibles. Consulta todo lo que incluye nuestro servicio de <a href=\"/limpieza-oficinas\">limpieza de oficinas</a>.</p>\n<h2>El mismo estándar que en la capital</h2>\n<p>No hay una cuadrilla para la costa y otra para el interior. El personal está dado de alta en la Seguridad Social, con seguro de responsabilidad civil, usa productos ecológicos y sigue un checklist en cada visita. Tienes una sola persona de contacto, facturación clara y sin permanencia: si algo cambia, el servicio se ajusta con un simple aviso.</p>\n<p>Además de oficinas, en el Valle del Guadalhorce hacemos <a href=\"/limpieza-comunidades\">limpieza de comunidades</a>, <a href=\"/limpieza-colegios\">colegios</a>, <a href=\"/limpieza-polideportivos\">polideportivos</a> y <a href=\"/limpieza-parkings\">parkings</a>.</p>",
+  "quote": "",
+  "faq": [
+   {
+    "q": "¿Qué pueblos del Valle del Guadalhorce cubrís?",
+    "a": "Coín, Alhaurín el Grande, Alhaurín de la Torre, Cártama y Estación de Cártama de forma habitual. Pizarra, Álora y el resto de la comarca los valoramos caso por caso según el volumen de horas."
+   },
+   {
+    "q": "¿Hacéis limpieza de oficinas en Coín?",
+    "a": "Sí: asesorías, gestorías, despachos y clínicas, antes de la apertura, al cierre o en fin de semana, con frecuencias de uno a cinco días por semana y reposición de consumibles."
+   },
+   {
+    "q": "¿Cobráis aparte el desplazamiento?",
+    "a": "No. El desplazamiento desde Málaga va incluido en el presupuesto cerrado que enviamos en 24 horas laborables."
+   },
+   {
+    "q": "¿Limpiáis naves en los polígonos de Cártama?",
+    "a": "Sí: barrido y fregado mecánico de grandes superficies, oficinas de parcela, aseos y limpieza de fin de obra antes de la entrega."
+   },
+   {
+    "q": "¿Hay permanencia?",
+    "a": "No. Si el servicio no te convence, se ajusta o se cancela con un simple preaviso."
+   }
+  ],
+  "faq_h2": "Preguntas frecuentes en el Valle del Guadalhorce",
+  "near": [
+   "limpieza-malaga",
+   "limpieza-mijas",
+   "limpieza-antequera"
+  ],
+  "wa_text": "Hola%2C%20quiero%20un%20presupuesto%20de%20limpieza%20en%20Co%C3%ADn.",
+  "cta_lede": "Dinos si es una oficina, una comunidad o una nave, y en qué pueblo del valle. Te enviamos la propuesta cerrada, gratis y sin compromiso, con el desplazamiento incluido.",
+  "img_alt": ""
  },
  "limpieza-colegios": {
   "title": "Limpieza de Colegios en Málaga | Actividades de Limpieza",
@@ -606,7 +675,7 @@
   "near": [
    "limpieza-rincon-de-la-victoria",
    "limpieza-torremolinos",
-   "limpieza-antequera"
+   "limpieza-coin"
   ],
   "wa_text": "Hola%2C%20quiero%20un%20presupuesto%20de%20limpieza%20en%20M%C3%A1laga.",
   "cta_lede": "Dinos en qué barrio está tu edificio — centro histórico, Teatinos, Carretera de Cádiz o El Palo — y qué necesitas. Te enviamos la propuesta cerrada, gratis y sin compromiso.",
@@ -752,9 +821,9 @@
  },
  "limpieza-oficinas": {
   "title": "Limpieza de Oficinas en Málaga | Actividades de Limpieza",
-  "desc": "Limpieza profesional de oficinas y empresas en Málaga. Servicio fuera de horario laboral, desinfección, suelos y cristales. Presupuesto en 24 h. ☎ 642 11 89 72",
+  "desc": "Limpieza de oficinas en Málaga, Torremolinos, Marbella, Rincón de la Victoria y Coín. Fuera de horario, desinfección, suelos y cristales. Presupuesto en 24 h.",
   "og_title": "Limpieza de Oficinas en Málaga | Actividades de Limpieza",
-  "og_desc": "Limpieza de oficinas y empresas en Málaga: fuera de horario, desinfección de superficies, suelos, cristales y consumibles. Presupuesto en 24 h.",
+  "og_desc": "Limpieza de oficinas y empresas en Málaga y provincia: fuera de horario, desinfección de superficies, suelos, cristales y consumibles. Presupuesto en 24 h.",
   "h1_old": "Limpieza de oficinas en Málaga: tu empresa, lista cada mañana",
   "lede": "Limpieza profesional para oficinas y empresas en Málaga: trabajamos fuera del horario laboral, desinfectamos superficies de contacto y reponemos consumibles. Presupuesto cerrado en 24 horas laborables, sin permanencia.",
   "checks": [
