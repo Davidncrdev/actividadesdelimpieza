@@ -1,4 +1,4 @@
-"""Seis artículos nuevos del blog. Cada uno enlaza a servicios, zonas y otros artículos."""
+"""Artículos nuevos del blog. Cada uno enlaza a servicios, zonas y otros artículos."""
 
 POSTS_NEW = [
  dict(
@@ -270,5 +270,185 @@ POSTS_NEW = [
 
 <h2>Cómo trabajamos en Actividades de Limpieza</h2>
 <p>Trabajamos sin permanencia, con propuesta cerrada en 24 horas laborables en la que figuran tareas, frecuencias, productos y precio. El equipo está dado de alta en la Seguridad Social y cuenta con seguro de responsabilidad civil. Si quieres ver cómo se plantea una propuesta, consulta <a href="/limpieza-comunidades">limpieza de comunidades</a>, y para hacerte una idea del coste, <a href="/blog/cuanto-cuesta-limpieza-comunidad-malaga">cuánto cuesta la limpieza de una comunidad en Málaga</a>. Si tienes la comunidad en la costa, también te será útil la <a href="/blog/limpieza-comunidades-costa-del-sol-verano">checklist de verano</a>.</p>
+'''),
+
+ dict(
+  slug='precio-limpieza-oficinas-malaga',
+  title='Precio de la Limpieza de Oficinas en Málaga: Qué Influye',
+  desc='Qué determina el precio de la limpieza de oficinas en Málaga: horas, frecuencia, metros, baños y consumibles. Cómo comparar presupuestos sin errores.',
+  h1='Cuánto cuesta la limpieza de oficinas en Málaga y de qué depende',
+  lede='El precio de limpiar una oficina se calcula con horas de trabajo, no con metros. Te explicamos qué lo sube, qué lo baja y cómo comparar presupuestos.',
+  cat='Oficinas', date='2026-12-19', img='oficinas', img_alt='Pasillo de oficina con mamparas de cristal y suelo pulido',
+  wa='Hola, quiero saber cuánto costaría limpiar mi oficina.',
+  body='''
+<p>«¿Cuánto cuesta limpiar una oficina?» es la primera pregunta de casi todas las empresas que nos llaman, y la respuesta honesta es que depende. Pero depende de cosas concretas y medibles. Si las conoces, podrás pedir presupuestos comparables, entender por qué dos ofertas son tan distintas y detectar cuándo un precio bajo esconde menos servicio.</p>
+
+<h2>El precio se calcula con horas, no con metros</h2>
+<p>Una empresa de limpieza seria calcula su precio a partir de las <b>horas de trabajo</b> que necesita tu oficina cada mes. Los metros cuadrados ayudan a estimarlas, pero no lo deciden todo: una oficina diáfana de 200 m² con suelo duro se limpia más rápido que un despacho de 120 m² dividido en diez salas, con moqueta y tres baños.</p>
+<p>Por eso, cuando un presupuesto te da un precio «por metro cuadrado» sin hablar de horas, pregunta cuántas horas hay detrás y cuántas personas. Es la única forma de saber qué estás comprando.</p>
+
+<h2>Lo que más influye en el precio</h2>
+<ul>
+<li><b>Frecuencia.</b> No cuesta lo mismo una visita diaria que dos por semana. Es el factor que más mueve el precio mensual.</li>
+<li><b>Número de baños y office.</b> Son las zonas que más tiempo llevan y las que más se notan si fallan.</li>
+<li><b>Número de puestos de trabajo.</b> Más personas significa más papeleras, más superficies de contacto y más uso de baños.</li>
+<li><b>Tipo de suelo.</b> La moqueta pide aspirado frecuente y, de vez en cuando, limpieza en profundidad. El suelo duro se friega más rápido.</li>
+<li><b>Cristales y mamparas.</b> Los interiores suelen entrar en el servicio periódico. Los exteriores en altura son un trabajo aparte, con su propio presupuesto.</li>
+<li><b>Horario.</b> Limpiar fuera del horario laboral es lo habitual. Los servicios nocturnos o en festivos pueden tener un coste distinto.</li>
+<li><b>Consumibles.</b> Papel higiénico, papel de manos, jabón y bolsas pueden ir incluidos o facturarse aparte.</li>
+<li><b>Ubicación.</b> En municipios alejados de la capital, el desplazamiento puede ir incluido o sumarse. Pregúntalo.</li>
+</ul>
+
+<h2>Cómo comparar dos presupuestos</h2>
+<p>El error más común es comparar solo el precio final. Antes de decidir, pon las ofertas una al lado de la otra y revisa:</p>
+<ol>
+<li><b>Horas por visita y personas asignadas.</b> Un precio un 20 % más bajo con la mitad de horas no es más barato.</li>
+<li><b>Tareas incluidas en cada visita</b> y las que se hacen cada semana o cada mes, por escrito.</li>
+<li><b>Productos y consumibles:</b> quién los pone y cómo se cobran.</li>
+<li><b>Permanencia y preaviso:</b> cuánto tiempo te comprometes y cómo se cancela.</li>
+<li><b>Personal dado de alta y seguro de responsabilidad civil.</b> Si algo se rompe, tiene que responder una empresa, no una persona.</li>
+<li><b>Sustituciones:</b> qué pasa cuando la persona habitual está de vacaciones o de baja.</li>
+</ol>
+
+<div class="callout">
+<p><b>Una señal de alarma:</b> un presupuesto que no detalla tareas ni horas. Si no está escrito, no se puede reclamar.</p>
+</div>
+
+<h2>Cómo bajar el precio sin perder calidad</h2>
+<p>Hay formas razonables de ajustar el coste sin que la oficina lo note:</p>
+<ul>
+<li><b>Combinar frecuencias.</b> Baños, office y papeleras cada día, y una limpieza completa de mesas, rodapiés y cristales interiores una o dos veces por semana.</li>
+<li><b>Dejar los puestos despejados</b> al final de la jornada. El equipo limpia más superficie en menos tiempo.</li>
+<li><b>Agrupar servicios.</b> Si la oficina está en un edificio con zonas comunes o garaje, coordinar la <a href="/limpieza-comunidades">limpieza de la comunidad</a> o del <a href="/limpieza-parkings">parking</a> con la misma empresa simplifica horarios y facturas.</li>
+<li><b>Revisar el servicio cada pocos meses.</b> El uso de una oficina cambia: más teletrabajo, una planta nueva, una temporada alta. Ajustar la frecuencia a tiempo evita pagar de más.</li>
+</ul>
+<p>Si quieres saber qué frecuencia necesita tu oficina, te ayudará nuestra guía sobre <a href="/blog/limpieza-oficinas-malaga-frecuencia-horarios">cada cuánto limpiar una oficina y en qué horario</a>.</p>
+
+<h2>Qué necesitamos para darte un precio cerrado</h2>
+<p>Con estos datos podemos preparar una propuesta exacta: metros cuadrados aproximados, número de baños, número de puestos, tipo de suelo, horario en el que se puede acceder y frecuencia que tienes en mente. Si el espacio lo requiere, lo visitamos sin coste.</p>
+<p>En <a href="/limpieza-oficinas">Actividades de Limpieza</a> enviamos el presupuesto cerrado en 24 horas laborables, sin permanencia, para oficinas de <a href="/limpieza-malaga">Málaga capital</a>, <a href="/limpieza-torremolinos">Torremolinos</a>, <a href="/limpieza-marbella">Marbella</a>, <a href="/limpieza-rincon-de-la-victoria">Rincón de la Victoria</a>, <a href="/limpieza-coin">Coín</a> y el resto de la provincia. <a href="/presupuesto">Pide tu presupuesto aquí</a>.</p>
+'''),
+
+ dict(
+  slug='checklist-limpieza-oficinas',
+  title='Checklist de Limpieza de Oficinas: Diaria, Semanal y Mensual',
+  desc='Qué limpiar en una oficina cada día, cada semana y cada mes: despachos, baños, office, suelos y cristales. Checklist práctica para tu empresa.',
+  h1='Checklist de limpieza de oficinas: qué limpiar cada día, semana y mes',
+  lede='Una lista clara de tareas por frecuencia para que la oficina esté siempre a punto y puedas comprobar que el servicio se cumple.',
+  cat='Oficinas', date='2026-12-19', img='malaga-catedral', img_alt='Catedral de Málaga, de noche, vista desde la calle',
+  wa='Hola, quiero un presupuesto de limpieza para una oficina.',
+  body='''
+<p>La mejor forma de saber si la limpieza de tu oficina funciona es tener una lista: qué se hace en cada visita, qué se hace cada semana y qué se hace cada mes. Sirve para pedir presupuesto, para comparar empresas y para revisar el servicio sin discusiones. Esta es la checklist que usamos como punto de partida, adaptada después a cada oficina.</p>
+
+<h2>Cada día (o en cada visita)</h2>
+<ul>
+<li><b>Papeleras y residuos:</b> vaciado, cambio de bolsa y separación de papel y envases si la oficina recicla.</li>
+<li><b>Baños:</b> inodoros, lavabos, grifería, espejos y suelo, con desinfectante.</li>
+<li><b>Consumibles:</b> reposición de papel higiénico, papel de manos y jabón.</li>
+<li><b>Office y zona de café:</b> encimera, fregadero, mesa y exterior de microondas y nevera.</li>
+<li><b>Superficies de contacto:</b> pomos, manetas, interruptores, botoneras del ascensor y pasamanos.</li>
+<li><b>Suelos de zonas de paso:</b> recepción, pasillos y entrada, aspirado o barrido y fregado.</li>
+<li><b>Recepción:</b> mostrador, mesa de espera y cristal de la puerta de entrada.</li>
+</ul>
+
+<h2>Cada semana</h2>
+<ul>
+<li><b>Mesas y puestos despejados:</b> superficie, pantallas por fuera (sin productos líquidos), teclados y teléfonos.</li>
+<li><b>Suelos de despachos y salas:</b> aspirado de moqueta y fregado de suelo duro en toda la oficina.</li>
+<li><b>Salas de reuniones:</b> mesa, sillas, pizarras y equipos de videoconferencia.</li>
+<li><b>Polvo en altura media:</b> estanterías, archivadores, marcos y alféizares.</li>
+<li><b>Cristales interiores y mamparas:</b> marcas de manos y huellas.</li>
+<li><b>Papeleras por dentro:</b> lavado y desinfección.</li>
+</ul>
+
+<h2>Cada mes</h2>
+<ul>
+<li><b>Cristales:</b> ventanas por dentro y, si son accesibles sin trabajos en altura, por fuera.</li>
+<li><b>Rodapiés, puertas y marcos.</b></li>
+<li><b>Rejillas de ventilación y aire acondicionado</b> (la parte visible).</li>
+<li><b>Sillas tapizadas:</b> aspirado y tratamiento de manchas.</li>
+<li><b>Interior de la nevera y del microondas del office,</b> con aviso previo a la plantilla.</li>
+<li><b>Lámparas y puntos de luz</b> al alcance.</li>
+</ul>
+
+<h2>Una o dos veces al año</h2>
+<ul>
+<li><b>Limpieza en profundidad de moquetas</b> con maquinaria.</li>
+<li><b>Abrillantado o tratamiento de suelos</b> de terrazo o mármol.</li>
+<li><b>Cristales exteriores en altura</b> y fachada, con medios adecuados.</li>
+<li><b>Limpieza tras una mudanza o una reforma.</b> Si has cambiado de distribución, la <a href="/limpieza-fin-de-obra">limpieza de fin de obra</a> elimina el polvo fino que deja cualquier obra.</li>
+</ul>
+
+<div class="callout">
+<p><b>Consejo:</b> pega la checklist en el cuarto de limpieza y pide que se marque en cada visita. En pocas semanas sabrás qué funciona y qué hay que ajustar.</p>
+</div>
+
+<h2>Cómo adaptar la checklist a tu oficina</h2>
+<p>No todas las oficinas necesitan todo. Un despacho profesional de cuatro personas puede pasar con dos visitas por semana; una oficina con atención al público necesita baños y recepción a diario. Algunas claves para ajustarla:</p>
+<ul>
+<li><b>Si recibes clientes,</b> recepción, baños de visitas y sala de reuniones van siempre en la lista diaria.</li>
+<li><b>Si hay moqueta,</b> sube la frecuencia de aspirado.</li>
+<li><b>Si es una clínica o un centro con público sensible,</b> la desinfección de superficies de contacto se refuerza y se usan protocolos específicos.</li>
+<li><b>Si se trabaja con documentación confidencial,</b> pacta qué no se toca y quién tiene acceso.</li>
+</ul>
+<p>Para decidir cuántas visitas necesitas, lee <a href="/blog/limpieza-oficinas-malaga-frecuencia-horarios">cada cuánto limpiar una oficina</a>, y para entender cómo se traduce en precio, <a href="/blog/precio-limpieza-oficinas-malaga">qué influye en el precio de la limpieza de oficinas</a>.</p>
+
+<h2>Una checklist en cada visita, por escrito</h2>
+<p>En <a href="/limpieza-oficinas">Actividades de Limpieza</a> cada servicio de oficina sale con su checklist pactada y una persona de contacto. Trabajamos en <a href="/limpieza-malaga">Málaga capital</a>, la Costa del Sol, la Axarquía, Antequera y el <a href="/limpieza-coin">Valle del Guadalhorce</a>. <a href="/presupuesto">Pide presupuesto</a> y te enviamos la propuesta cerrada en 24 horas laborables.</p>
+'''),
+
+ dict(
+  slug='limpieza-oficinas-empresa-externa-o-personal-propio',
+  title='Limpieza de Oficinas: ¿Empresa Externa o Personal Propio?',
+  desc='Ventajas e inconvenientes de contratar una empresa de limpieza para tu oficina o tener personal propio: costes, bajas, vacaciones, productos y control.',
+  h1='Limpieza de oficinas: ¿empresa externa o personal propio?',
+  lede='Contratar a alguien en plantilla o externalizar en una empresa de limpieza. Lo que conviene saber de costes, sustituciones y responsabilidades antes de decidir.',
+  cat='Oficinas', date='2026-12-19', img='malaga-muelle-uno', img_alt='Paseo del Muelle Uno en el puerto de Málaga',
+  wa='Hola, estoy valorando externalizar la limpieza de mi oficina.',
+  body='''
+<p>Muchas empresas pequeñas empiezan con una persona de confianza que limpia la oficina unas horas por semana. Cuando la plantilla crece, o cuando esa persona se va de vacaciones, aparece la duda: ¿seguimos con personal propio o contratamos una empresa de limpieza? No hay una respuesta única, pero sí unas cuantas cuentas que conviene hacer.</p>
+
+<h2>Lo que implica tener personal propio</h2>
+<p>Contratar a una persona para la limpieza es contratar a un empleado más, con todo lo que supone:</p>
+<ul>
+<li><b>Contrato y Seguridad Social,</b> con el convenio colectivo que corresponda.</li>
+<li><b>Vacaciones, bajas y permisos.</b> Cuando la persona no está, la oficina se queda sin limpiar o hay que buscar sustituto.</li>
+<li><b>Productos, utensilios y maquinaria,</b> que compra y repone la empresa.</li>
+<li><b>Formación</b> en productos, superficies delicadas y prevención de riesgos laborales.</li>
+<li><b>Gestión y supervisión,</b> que suele acabar en manos de alguien que tiene otro trabajo.</li>
+</ul>
+<p>A cambio, tienes a alguien que conoce la oficina al detalle y que está disponible dentro de la jornada, algo útil si necesitas repasos frecuentes con la oficina abierta.</p>
+
+<h2>Lo que aporta una empresa de limpieza</h2>
+<ul>
+<li><b>Un precio cerrado al mes,</b> con productos y, si se pacta, consumibles incluidos.</li>
+<li><b>Sustituciones cubiertas.</b> Las vacaciones y las bajas son problema de la empresa, no tuyo.</li>
+<li><b>Personal formado y asegurado,</b> con seguro de responsabilidad civil si algo se rompe.</li>
+<li><b>Maquinaria</b> para trabajos puntuales: moquetas, abrillantado de suelos o <a href="/limpieza-con-maquinaria">grandes superficies</a>.</li>
+<li><b>Flexibilidad:</b> subir o bajar la frecuencia sin modificar contratos laborales.</li>
+<li><b>Una persona de contacto</b> y una checklist por escrito para revisar el servicio.</li>
+</ul>
+<p>El inconveniente principal es el control del día a día: por eso es importante pedir un equipo fijo, que conozca la oficina, y un canal claro para comunicar incidencias.</p>
+
+<h2>Cómo hacer la comparación de costes</h2>
+<p>Para comparar de verdad, suma todo lo que cuesta el personal propio en un año: salario bruto, cotizaciones a la Seguridad Social, vacaciones (y quién limpia mientras tanto), bajas, productos, utensilios y el tiempo de quien lo gestiona. Divide entre doce y compáralo con el precio mensual cerrado de una empresa por las mismas horas y tareas.</p>
+<p>En oficinas pequeñas, con pocas horas semanales, la diferencia suele estar en las sustituciones y en los productos. En oficinas grandes, en la maquinaria y en la flexibilidad. Si quieres entender cómo se forma el precio de una empresa, lo explicamos en <a href="/blog/precio-limpieza-oficinas-malaga">qué influye en el precio de la limpieza de oficinas</a>.</p>
+
+<div class="callout">
+<p><b>Si ya tienes una empresa y quieres cambiar:</b> pregunta a la nueva empresa cómo afecta el cambio al personal que limpia ahora tu oficina. En el sector de la limpieza, los convenios colectivos suelen regular la subrogación del personal cuando cambia la empresa adjudicataria.</p>
+</div>
+
+<h2>Cuándo suele compensar externalizar</h2>
+<ul>
+<li>Cuando no quieres depender de una sola persona para algo que tiene que hacerse cada día.</li>
+<li>Cuando la oficina tiene picos: mudanzas, reformas, temporadas con más plantilla.</li>
+<li>Cuando necesitas trabajos que requieren maquinaria o productos específicos.</li>
+<li>Cuando nadie en la empresa tiene tiempo para gestionar la limpieza.</li>
+</ul>
+<p>Y suele compensar el personal propio cuando necesitas a alguien presente durante toda la jornada, con tareas que van más allá de la limpieza.</p>
+
+<h2>Si decides externalizar</h2>
+<p>Antes de firmar, revisa la checklist de tareas (te dejamos una en <a href="/blog/checklist-limpieza-oficinas">checklist de limpieza de oficinas por frecuencia</a>) y las <a href="/blog/como-elegir-empresa-limpieza-malaga">siete preguntas para elegir empresa de limpieza</a>.</p>
+<p>En <a href="/limpieza-oficinas">Actividades de Limpieza</a> trabajamos con equipo propio, dado de alta y asegurado, sin permanencia y con presupuesto cerrado en 24 horas laborables. Damos servicio en <a href="/limpieza-malaga">Málaga capital</a>, <a href="/limpieza-torremolinos">Torremolinos</a>, <a href="/limpieza-benalmadena">Benalmádena</a>, <a href="/limpieza-fuengirola">Fuengirola</a>, <a href="/limpieza-marbella">Marbella</a> y el resto de la provincia. <a href="/presupuesto">Pide tu presupuesto</a>.</p>
 '''),
 ]

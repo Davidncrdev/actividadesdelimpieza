@@ -569,11 +569,14 @@ def office_block(z):
 
 def office_zones():
     items = ''.join('<li><a href="/%s"><b>Limpieza de oficinas en %s</b></a>: %s</li>' % (z['slug'], esc(z['short']), esc(z['hoods'])) for z in ZONES)
+    guides = ''.join('<li><a href="/blog/%s">%s</a></li>' % (p['slug'], esc(p['h1'])) for p in all_posts() if p['cat'] == 'Oficinas')
     return f"""
 <h2>Limpieza de oficinas en Málaga y provincia</h2>
 <p>Damos servicio de limpieza de oficinas en toda la provincia, con los mismos equipos y el mismo presupuesto cerrado. Estas son las zonas donde trabajamos a diario:</p>
 <ul>{items}</ul>
 <p>Si tu oficina está en otro municipio, <a href="/contacto">escríbenos</a>: valoramos cada caso.</p>
+<h2>Guías para contratar la limpieza de tu oficina</h2>
+<ul>{guides}</ul>
 """
 
 
