@@ -813,7 +813,7 @@ def build_blog(posts):
     rows = ''.join('<a class="post-row" href="/blog/%s" data-reveal><div><h2>%s</h2><p>%s</p><p class="meta">%s · %s · %d min de lectura</p></div>%s</a>' % (
         p['slug'], esc(p['h1']), esc(p['lede']), esc(p['cat']), fmt_date(p['date']), p['mins'], picture(img(p['img']), p['img_alt'])) for p in posts)
     hero = split([('Inicio', '/'), ('Blog', None)], 'Aprende a contratar mejor la limpieza',
-                 'Precios orientativos, guías por servicio y las preguntas que conviene hacer antes de firmar. Escrito por el equipo de Actividades de Limpieza.',
+                 'Qué influye en el precio, guías por servicio y las preguntas que conviene hacer antes de firmar. Escrito por el equipo de Actividades de Limpieza.',
                  '<a class="btn" href="/presupuesto">Pedir presupuesto</a>', img('malaga-larios'), 'Calle Larios de Málaga, con edificios de ladrillo y balcones')
     body = f"""{hero}
 <div class="wrap"><section class="index-list" aria-label="Artículos" style="padding-top:var(--gap-section)">{rows}</section></div>
